@@ -22,7 +22,8 @@ O Samba fornece serviços de arquivo e impressão seguros, estáveis ​​e rá
 
 Nesta seção serão mostrados os principais diretórios usados pelo SAMBA:
 
--
+- **/etc/samba/** -> Derivados do Red Hat/Debian. Principal diretório.
+- **/var/log/samba/** -> Derivados do Red Hat/Debian. Diretório onde ficam os logs.
 
 ---
 
