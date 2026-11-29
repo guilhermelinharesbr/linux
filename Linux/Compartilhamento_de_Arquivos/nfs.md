@@ -35,6 +35,8 @@ Nesta seção serão mostrados os principais arquivos usados pelo NFS:
 - **/etc/sysconfig/nfs** -> Derivados do Red Hat 7 ou anterioes. Arquivo com algumas configurações do NFS.
 - **/etc/default/nfs-common** -> Derivados do Debian. Arquivo com algumas configurações do NFS.
 - **/etc/default/nfs-kernel-server** -> Derivados do Debian. Arquivo com algumas configurações do NFS.
-- **/var/lib/nfs/etab** -> Arquivo que é alimentado quando se tem algum compartilhamento NFS disponível no servidor.  
+- **/var/lib/nfs/etab** -> Arquivo que é alimentado quando se tem algum compartilhamento NFS disponível no servidor.
+**/etc/fstab** -> Caso deseje que o compartilhamento do NFS já suba com o sistema operacional.
+**/var/log/syslog** -> Derivados do Debian. Arquivo de log do sistema, pois o NFS não tem arquivo do log próprio. No Red Hat 8 em diante usa-se por padrão o journalctl, nos derivados do Debian também pode-se usar o journalctl. Ex: tail -f /var/log/syslog. 
 
 ---
