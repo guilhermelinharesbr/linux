@@ -31,6 +31,7 @@ Nesta seção serão mostrados os principais diretórios usados pelo SAMBA:
 
 Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 
+- **/etc/samba/smb.conf** -> Derivados do Red Hat/Debian. Principal arquivo de configuração.
 - 
 
 ---
