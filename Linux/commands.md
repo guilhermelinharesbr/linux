@@ -26,6 +26,7 @@
 - [env](#env)
 - [ethtool](#ethtool)
 - [exit](#exit)
+- [expand / unexpand](#expand--unexpand)
 - [export](#export)
 - [faillog](#faillog)
 - [fdisk](#fdisk)
@@ -452,6 +453,29 @@ Ex:
 #### exit
 
 Serve para sair da sessão.
+
+---
+
+#### expand / unexpand
+
+O comando **expand** no Linux permite converter tabs em espaços em um arquivo e quando nenhum arquivo é especificado, ele lê a partir da entrada padrão.
+
+**expand** - convert tabs to spaces.
+**unexpand** - convert spaces to tabs.
+
+Esses comandos vêm do mundo da programação. Muito útil para indentar códigos fontes.
+
+_Exemplos_:
+
+Ex. Para convertar os tabs dentro do arq1 em espaços em branco: 
+```bash
+expand arq1
+```
+
+Ex2. Para converter todos os espaços em branco dentro do arq1 e jogar no arq2 já com a separação toda por Tabs: 
+```bash
+unexpand arq1 > arq2
+```
 
 ---
 
