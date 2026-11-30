@@ -859,6 +859,8 @@ tcp6       0      0 :::443                  :::\*                    LISTEN     
 
 nl vem de _Number Lines_.
 
+O comando `nl` numera as linhas em arquivos de texto, fornecendo uma visão geral da localização das linhas. Por padrão, ele numera apenas as linhas não vazias, mas esse comportamento pode ser modificado. Sintaxe: `nl [opções] [nome_do_arquivo]`. Se nenhum arquivo for especificado, o `nl` lê da entrada padrão (stdin). É útil para processamento de texto quando os números de linha são necessários para referência ou depuração.
+
 As opções frequentemente utilizadas são:
 **-h** sub-opção: Utilizada para formatar o cabeçalho do texto. O padrão é não numerar o cabeçalho;
 
@@ -884,7 +886,8 @@ Maria de Lourdes 10,0 100% Aprovado
 Mário Cabral 9,5 100% Aprovado
 \\:
 —————————————————————————————————
-**nl arquivo.txt**
+
+`nl arquivo.txt`
 
 Resultado será:
 Relatório de Notas e Frequência dos alunos de Engenharia de Software
