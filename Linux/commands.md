@@ -18,6 +18,7 @@
 - [clear](#clear)
 - [cp](#cp)
 - [curl](#curl)
+- [cut](#cut)
 - [date](#date)
 - [df](#df)
 - [du](#du)
@@ -312,6 +313,66 @@ Ex:
 **curl www.google.com.br**  
 **curl google.com**  
 **curl --connect-timeout 5 http://$IPADDRESS**  -> Imprime na tela o conteúdo do servidor, a opção de _conection-timeout_ serve para tentar somente até 5 segundos, depois disso ele não tenta novamente.
+
+---
+
+#### cut
+
+Ele lê o conteúdo de um ou mais arquivos e tem como saída uma coluna vertical. 
+Usado para recortar parte de um texto.
+
+Suas opções mais frequentes são:
+- **-b** número, **--bytes=LIST**: Imprime uma lista vertical com o byte número (da esquerda para direita);
+- **-c** número, **--characters=LIST**: Imprime uma lista vertical com o caractere número (da esquerda para direita);
+- **-d** delimitador, **--delimiter=DELIM**: Configura o delimitador que separa uma coluna da outra. O padrão é o Tab;
+- **-f** número, **--fields=LIST**: Imprime a coluna número.
+
+Exemplos:
+
+Ex: Corta e exibe somente do caractere 1 ao 5:
+```bash
+cut -c1-5 alunos.txt 
+```
+
+Ex2: Corta e exibe somente do caractere 5 ao 10:
+```bash
+cut -c5-10 alunos.txt 
+```
+
+Ex3: Corta e exibe somente os caracteres 1, 2 e 5:
+```bash
+cut -c1,2,5 alunos.txt  
+```
+
+Ex4: Corta e exibe somente os caracteres 1 ao 5, mesmo omitindo o 1:
+```bash
+cut -c-5 alunos.txt 
+```
+
+Ex5: Corta e exibe somente os caracteres 5 em diante, mesmo omitindo o final:
+```bash
+cut -c5- alunos.txt 
+```
+
+Ex6: Corta e exibe somente os bytes do 1 ao 5, nesse arquivo de texto os bytes e caracteres coincidem de tamanho:
+```bash
+cut -b1-5 alunos.txt 
+```
+
+Ex7: Define como delimitador o espaço em branco e corta o primeiro campo(coluna). Vale ressaltar que neste exemplo caso entre duas palavras tenha um TAB ao invés do espaço em branco a palavra não será recortada:
+```bash
+cut -d" " -f1 alunos.txt 
+```
+
+Ex8: Define como delimitador o espaço em branco e corta para exibir todos os caracteres a partir do campo 2:
+```bash
+cut -d" " -f2- alunos.txt  
+```
+
+Ex9: Define como delimitador o espaço em branco e corta para exibir os campos 1 e 3 das linhas:
+```bash
+cut -d" " -f1,3 alunos.txt  
+```
 
 ---
 
