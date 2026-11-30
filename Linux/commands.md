@@ -1329,6 +1329,8 @@ O comando tr pode fazer a troca de caracteres da variável de busca pela variáv
 
 Pega um conteúdo de texto e substitui um caractere ou deletar um caractere.
 
+O comando `tr` no Linux é um utilitário de linha de comando que traduz ou substitui caracteres. Ele lê da entrada padrão e escreve na saída padrão. Embora seja comumente usado para aplicações de tradução, o `tr` possui funcionalidades versáteis no processamento de texto do Linux. Variando desde a substituição de uma lista de caracteres até a exclusão ou compactação de repetições de caracteres, o `tr` se apresenta como uma ferramenta robusta para manipulação de texto baseada em fluxo.
+
 As opções mais frequentes são:
 - **-d**, **--delete** -> Apaga as ocorrências da variável de busca;
 - **-s**, **--squeeze-repeats** -> Suprime as ocorrências repetidas da variável de busca;
