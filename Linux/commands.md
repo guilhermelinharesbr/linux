@@ -98,6 +98,7 @@
 - [time](#time)
 - [timedatctl](#timedatectl)
 - [touch](#touch)
+- [tr](#tr)
 - [traceroute](#traceroute)
 - [tree](#tree)
 - [truncate](#truncate)
@@ -1317,6 +1318,57 @@ Ex:
 **touch novo_arquivo**
 
 **touch arq{1..10}.txt** -> Cria dez arquivos, de arq1.txt até arq10.txt.
+
+---
+
+#### tr
+
+O comando **tr**[translate/transformation] no Linux faz a troca de uma variável por outra especificada. Este comando não trabalha diretamente com arquivos, portanto deve ser utilizado com a saída padrão de outro comando, com o condutor pipe. 
+
+O comando tr pode fazer a troca de caracteres da variável de busca pela variável de troca, mas o número de caracteres precisa ser o mesmo em ambas.
+
+Pega um conteúdo de texto e substitui um caractere ou deletar um caractere.
+
+As opções mais frequentes são:
+- **-d**, **--delete** -> Apaga as ocorrências da variável de busca;
+- **-s**, **--squeeze-repeats** -> Suprime as ocorrências repetidas da variável de busca;
+
+_Exemplos_:
+
+Ex: Transforma todas as letras minúsculas em maiúsculas:
+```bash
+cat alunos.txt | tr a-z A-Z
+```
+
+Ex2: Transforma todas as letras A maiúsculas em E maiúsculas:
+```bash
+cat alunos.txt | tr A E
+```
+
+Ex3: Troca onde tiver a letra **e** por **E** e a letra **i** por **I**, não importando se estão juntas ou não:
+```bash
+cat alunos.txt | tr ei EI
+```
+
+Ex4: Transforma todas as letras maiúsculas em minúsculas:
+```bash
+cat alunos.txt | tr [:upper:] [:lower:]
+```
+
+Ex5: Onde tiver espaço em branco será colocado um underline:
+```bash
+cat alunos.txt | tr ' ' '_'
+```
+
+Ex6: Deleta todas as letras A maiúsculas:
+```bash
+cat alunos.txt | tr -d A
+```
+
+Ex7: Deleta todos os espaços em branco:
+```bash
+cat alunos.txt | tr -d [:blank:]
+```
 
 ---
 
