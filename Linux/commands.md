@@ -46,6 +46,7 @@
 - [inxi](#inxi)
 - [ip](#ip)
 - [jobs](#jobs)
+- [join](#join)
 - [kill](#kill)
 - [killall](#killall)
 - [last](#last)
@@ -321,13 +322,16 @@ Ex:
 Ele lê o conteúdo de um ou mais arquivos e tem como saída uma coluna vertical. 
 Usado para recortar parte de um texto.
 
-Suas opções mais frequentes são:
+O comando `cut` é um utilitário de processamento de texto que permite recortar trechos de cada linha de um arquivo ou saída e exibi-los na saída padrão (geralmente, o terminal). É comumente usado em scripts e pipelines, especialmente para operações com arquivos e manipulação de texto.
+
+Suas _opções_ mais frequentes são:
+
 - **-b** número, **--bytes=LIST**: Imprime uma lista vertical com o byte número (da esquerda para direita);
 - **-c** número, **--characters=LIST**: Imprime uma lista vertical com o caractere número (da esquerda para direita);
 - **-d** delimitador, **--delimiter=DELIM**: Configura o delimitador que separa uma coluna da outra. O padrão é o Tab;
 - **-f** número, **--fields=LIST**: Imprime a coluna número.
 
-Exemplos:
+_Exemplos_:
 
 Ex: Corta e exibe somente do caractere 1 ao 5:
 ```bash
@@ -665,6 +669,37 @@ Exemplo de uso:
 CTRL+Z
 jobs -l
 bg 1**  -> Para executar em background o comando que foi parado e recebeu o número de tarefa 1.
+
+---
+
+#### join
+
+O comando **join** une as linhas de ambos os arquivos que tenham um índice comum. O comando join poderá ser utilizado como um banco de dados simples.
+
+É um comando um pouco limitado, pois as linhas precisam estar na mesma ordem.
+Ou seja, o comando join une arquivos que tenham linhas com índice em comum e em sequência iguais.
+
+As _opções_ frequentemente utilizadas são:
+**-j1** número: Escolhe o campo número como índice para o arquivo1.
+**-j2** número: Escolhe o campo número como índice para o arquivo2.
+**-j** número: Escolhe o campo número como índice para ambos os arquivos.
+
+_Exemplos_:
+
+Ex: Considera que o índice é o campo 1:
+```bash
+join codigo-aluno.txt notas-aluno.txt
+```
+
+Ex2: Considera que o índice é o campo 1:
+```bash
+join -j1 codigo-aluno.txt notas-aluno.txt
+```
+
+Ex3: Considera que o índice é o campo 2, porém é importante salientar que o campo 2 de ambos os arquivos precisam possuir um índice em comum e estarem ordenados, caso não sejam não será possível fazer um join neles:
+```bash
+join -j2 codigo-aluno.txt notas-aluno.txt
+```
 
 ---
 
