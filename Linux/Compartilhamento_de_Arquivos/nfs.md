@@ -36,7 +36,13 @@ yum install rpcbind nfs-utils
 #### Comandos
 
 - **systemctl** start|stop|status|restart **rpcbind nfs-server** -> Para administrar os serviços.
-- 
+- **showmount -e** -> Mostra a lista de exportação do servidor NFS.
+- **showmount -e** [ip do servidor] -> Mostra a lista de exportação do servidor NFS disponíveis neste cliente.
+- **exportfs** -> Lista o que está montado no momento.
+
+
+
+
 
 
 ---
