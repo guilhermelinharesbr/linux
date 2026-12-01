@@ -5,6 +5,7 @@
 ### Sumário
 - [Definição](#definição)
 - [Pacotes de instalação](#pacotes-de-instalação)
+- [Comandos](#comandos)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
 
@@ -29,6 +30,14 @@ dnf install rpcbind nfs-utils
 ou
 yum install rpcbind nfs-utils
 ```
+
+---
+
+#### Comandos
+
+- **systemctl** start|stop|status|restart **rpcbind nfs-server** -> Para administrar os serviços.
+- 
+
 
 ---
 
