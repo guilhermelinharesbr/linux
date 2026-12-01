@@ -39,6 +39,13 @@ yum install rpcbind nfs-utils
 - **showmount -e** -> Mostra a lista de exportação do servidor NFS.
 - **showmount -e** [ip do servidor] -> Mostra a lista de exportação do servidor NFS disponíveis neste cliente.
 - **exportfs** -> Lista o que está montado no momento.
+- **exportfs -a** -> A opção **-a** _export_ or _unexport_ all directories. Com este comando disponibiliza todos os diretórios. Eles ficarão sempre disponíveis no servidor de arquivos, mesmo que reinicie o sistema.
+- **exportfs -v** -> A opção **-v** vem de _verbose_. When exporting or unexporting, show what's going on. When displaying the current export list, also display the list of export options. Mostra um resumo da configuração do arquivo _/etc/exports_.
+- **exportfs -r** -> Para que as alterações entrem em produção é preciso usar este comando.
+A opção **-r** vem de _reexport_.  Reexport all directories, synchronizing /var/lib/nfs/etab with /etc/exports and files under /etc/exports.d. This option removes entries in /var/lib/nfs/etab  which have been deleted from /etc/exports or files under /etc/exports.d, and removes any entries from the kernel export table which are no longer valid.
+
+
+
 
 
 
