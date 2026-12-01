@@ -43,14 +43,9 @@ yum install rpcbind nfs-utils
 - **exportfs -v** -> A opção **-v** vem de _verbose_. When exporting or unexporting, show what's going on. When displaying the current export list, also display the list of export options. Mostra um resumo da configuração do arquivo _/etc/exports_.
 - **exportfs -r** -> Para que as alterações entrem em produção é preciso usar este comando.
 A opção **-r** vem de _reexport_.  Reexport all directories, synchronizing /var/lib/nfs/etab with /etc/exports and files under /etc/exports.d. This option removes entries in /var/lib/nfs/etab  which have been deleted from /etc/exports or files under /etc/exports.d, and removes any entries from the kernel export table which are no longer valid.
-
-
-
-
-
-
-
-
+- **exportfs -ua** -> A opção **-u** vem de _unexport_ one or more directories. Quando junta-se as opções **-ua** é para remover a exportação de todos os diretórios. Similar ao comando umount.
+- **exportfs 192.168.1.229:/etc/ -o ro,sync** -> Para compartilhar temporariamente, ou seja, se reiniciar o sistema este compartilhamento não iniciará montado. Neste caso foi compartilhado o diretório /etc/ da máquina de IP 192.168.1.226(servidor) para a máquina de IP 192.168.1.229(cliente).
+- **mount -t nfs 10.40.20.226:/opt/nfs /mnt/nfs** -> Similar como se monta um file system, que é usando o comando mount e o arquivo /etc/fstab, o NFS usa o comando mount, o arquivo /etc/exports e o arquivo /etc/fstab.
 
 ---
 
