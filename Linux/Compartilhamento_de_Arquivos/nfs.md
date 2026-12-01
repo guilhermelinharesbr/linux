@@ -4,6 +4,7 @@
 
 ### Sumário
 - [Definição](#definição)
+- [Pacotes de instalação](#pacotes-de-instalação)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
 
@@ -12,6 +13,22 @@
 #### Definição
 
 O protocolo **NFS** (Network File System) é um protocolo de sistema de arquivos distribuído que permite acessar arquivos e diretórios em outra máquina pela rede como se fossem locais. Criado pela Sun Microsystems em 1984, ele funciona no modelo cliente-servidor e é muito comum em ambientes Linux e UNIX.
+
+---
+
+#### Pacotes de instalação
+
+Derivados do Debian:
+```bash
+apt install rpcbind nfs-common nfs-kernel-server
+```
+
+Derivados do Red Hat:
+```bash
+dnf install rpcbind nfs-utils
+ou
+yum install rpcbind nfs-utils
+```
 
 ---
 
