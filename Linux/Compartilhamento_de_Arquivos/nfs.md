@@ -51,6 +51,10 @@ A opção **-r** vem de _reexport_.  Reexport all directories, synchronizing /va
 - **mount | grep nfs** -> Mostra diversas informações, como nome do compartilhamento, onde está montado, versão do NFS, etc.
 - **nfsstat** -> Lista estatísticas do NFS.
 - **nfsstat -s** -> A opção **-s** show NFS server statistics. Os dados coletados pelo nfsstat são cumulativos, ou seja, quanto mais usar o NFS mais dados terá para observar.
+- **nfsstat -l** -> A opção **-l** prints stats in _list_ format.
+- **nfsstat -m** -> A opção **-m** show statistics on _mounted_ NFS filesystems.
+- **nfsstat -c** -> A opção **-c** show NFS _client_ statistics.
+
 
 
 
