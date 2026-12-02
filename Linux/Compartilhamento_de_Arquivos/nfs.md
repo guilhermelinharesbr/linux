@@ -9,6 +9,7 @@
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
 - [Serviços/Portas](#serviçosportas)
+- [Versões](#)
 
 ---
 
@@ -92,5 +93,13 @@ Nesta seção serão mostrados os principais arquivos usados pelo NFS:
 - **ps aux | grep -E "rpc|nfs"** -> Derivados do Red Hat/Debian. Para ver se o daemon nfsd está em execução e o rpcbind.
 - **rpcinfo -p** -> Mostra os serviços que estão funcionando, incluindo o mountd e o portmapper, também informa a porta. 
     - Ex: o nfs rodando rodando na porta 2049(TCP/UDP) e o portmapper/rpcbind na 111(TCP/UDP).
+
+---
+
+#### Versões
+
+O NFSv1 foi lançado em 1984.
+
+A versão mais recente é a NFSv4.2 de 2016.
 
 ---
