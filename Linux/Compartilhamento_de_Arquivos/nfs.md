@@ -8,6 +8,7 @@
 - [Comandos](#comandos)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
+- [Serviços/Portas](#serviçosportas)
 
 ---
 
@@ -83,5 +84,13 @@ Nesta seção serão mostrados os principais arquivos usados pelo NFS:
 - **/var/lib/nfs/etab** -> Arquivo que é alimentado quando se tem algum compartilhamento NFS disponível no servidor.
 **/etc/fstab** -> Caso deseje que o compartilhamento do NFS já suba com o sistema operacional.
 **/var/log/syslog** -> Derivados do Debian. Arquivo de log do sistema, pois o NFS não tem arquivo do log próprio. No Red Hat 8 em diante usa-se por padrão o journalctl, nos derivados do Debian também pode-se usar o journalctl. Ex: tail -f /var/log/syslog. 
+
+---
+
+#### Serviços/Portas
+
+- **ps aux | grep -E "rpc|nfs"** -> Derivados do Red Hat/Debian. Para ver se o daemon nfsd está em execução e o rpcbind.
+- **rpcinfo -p** -> Mostra os serviços que estão funcionando, incluindo o mountd e o portmapper, também informa a porta. 
+    - Ex: o nfs rodando rodando na porta 2049(TCP/UDP) e o portmapper/rpcbind na 111(TCP/UDP).
 
 ---
