@@ -54,9 +54,9 @@ A opção **-r** vem de _reexport_.  Reexport all directories, synchronizing /va
 - **nfsstat -l** -> A opção **-l** prints stats in _list_ format.
 - **nfsstat -m** -> A opção **-m** show statistics on _mounted_ NFS filesystems.
 - **nfsstat -c** -> A opção **-c** show NFS _client_ statistics.
-
-
-
+- **nfsstat -3** -> A opção **3** show NFS version 3 statistics.
+- **nfsstat -4** -> A opção **4** show NFS version 4 statistics.
+- **journalctl -u rpcbind ; journalctl -u nfs-server ; journalctl -u nfs-mountd** ou **journalctl -u nfs-server -f** ou **journalctl -u nfs-server -n 50** -> Derivados do Red Hat/Debian. Para verificar os logs do NFS.
 
 ---
 
