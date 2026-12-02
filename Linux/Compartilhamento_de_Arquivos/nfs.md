@@ -46,6 +46,13 @@ A opção **-r** vem de _reexport_.  Reexport all directories, synchronizing /va
 - **exportfs -ua** -> A opção **-u** vem de _unexport_ one or more directories. Quando junta-se as opções **-ua** é para remover a exportação de todos os diretórios. Similar ao comando umount.
 - **exportfs 192.168.1.229:/etc/ -o ro,sync** -> Para compartilhar temporariamente, ou seja, se reiniciar o sistema este compartilhamento não iniciará montado. Neste caso foi compartilhado o diretório /etc/ da máquina de IP 192.168.1.226(servidor) para a máquina de IP 192.168.1.229(cliente).
 - **mount -t nfs 10.40.20.226:/opt/nfs /mnt/nfs** -> Similar como se monta um file system, que é usando o comando mount e o arquivo /etc/fstab, o NFS usa o comando mount, o arquivo /etc/exports e o arquivo /etc/fstab.
+- **df -Th** -> Para verficar se os compartilhamentos foram montados.
+- **grep nfs /proc/mounts** -> Mostra diversas informações, como nome do compartilhamento, onde está montado, versão do NFS, etc.
+- **mount | grep nfs** -> Mostra diversas informações, como nome do compartilhamento, onde está montado, versão do NFS, etc.
+- **nfsstat** -> Lista estatísticas do NFS.
+- **nfsstat -s** -> A opção **-s** show NFS server statistics. Os dados coletados pelo nfsstat são cumulativos, ou seja, quanto mais usar o NFS mais dados terá para observar.
+
+
 
 ---
 
