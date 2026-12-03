@@ -1,12 +1,12 @@
 # SCP
 
+---
 
 ### Sumário
 - [Definição](#definição)
 - [Pacote de instalação](#site-oficial)
 - [Opções](#opções)
 - [Exemplos](#exemplos)
-
 
 ---
 
@@ -18,7 +18,6 @@ O comando scp no Linux faz a cópia de arquivos de/para computadores remotos uti
 O scp pode ser utilizado para enviar ou receber arquivos, dependendo se a origem ou o destino é um caminho de cópia remoto.
 
 Um caminho remoto tem a seguinte sintaxe: usuário@endereço:/diretório.
-
 
 ---
 
@@ -74,7 +73,6 @@ Ex1.3. Enviando o conteúdo inteiro do diretório /tmp/diretorio1 de forma recur
 scp -P12578 -r -p /tmp/diretorio1 root@192.168.1.105:/tmp
 ```
 
-
 --
 
 Ex2.0. **Recebendo/pegando** um arquivo de um servidor remoto:
@@ -91,6 +89,5 @@ Ex2.2. Recebendo/pegando o arquivo de nome arq2 utilizando o usuário root da VM
 ```bash
 scp -P12578 root@192.168.1.105:/tmp/arq2 /tmp 
 ```
-
 
 ---
