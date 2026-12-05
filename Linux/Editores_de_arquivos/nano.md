@@ -6,6 +6,10 @@
 - [Site oficial](#site-oficial)
 - [Pacote de instalação](#pacote-de-instalação)
 - [Comandos](#comandos)
+    - [nano](#nano-1)
+    - [nano nome_arquivo](#nano-nome_arquivo)
+    - [CTRL + g](#ctrl--g)
+    - [CTRL + x](#ctrl--x)
 
 ---
 
@@ -55,5 +59,17 @@ Entra no editor. Já entra em modo de edição.
 #### nano nome_arquivo
 
 Entra no editor e já coloca um nome no arquivo, ou então edita um arquivo já existente. Já entra em modo de edição.
+
+---
+
+#### CTRL + g
+
+Entra no menu de ajuda.
+
+---
+
+#### CTRL + x
+
+Sai do editor e pergunta se deseja salvar o arquivo,  **y** para salvar e **n** para sair sem salvar, ou **Ctrl+c** para cancelar a saída do arquivo.
 
 ---
