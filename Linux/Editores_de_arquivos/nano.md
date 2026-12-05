@@ -11,6 +11,7 @@
     - [CTRL + g](#ctrl--g)
     - [CTRL + x](#ctrl--x)
     - [CTRL + o](#ctrl--o)
+    - [CTRL + s](#ctrl--s)
 
 ---
 
@@ -78,5 +79,11 @@ Sai do editor e pergunta se deseja salvar o arquivo,  **y** para salvar e **n** 
 #### CTRL + o
 
 Salva o arquivo. Muito usado para salvar um arquivo de cópia. Como se fosse o Save as no Libre Office.
+
+---
+
+#### CTRL + s
+
+Salva o arquivo e permite ao usuário continuar trabalhando no arquivo.
 
 ---
