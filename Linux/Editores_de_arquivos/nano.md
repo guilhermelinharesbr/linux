@@ -47,3 +47,13 @@ yum install nano
 ---
 
 #### nano
+
+Entra no editor. Já entra em modo de edição.
+
+---
+
+#### nano nome_arquivo
+
+Entra no editor e já coloca um nome no arquivo, ou então edita um arquivo já existente. Já entra em modo de edição.
+
+---
