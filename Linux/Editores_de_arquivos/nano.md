@@ -12,6 +12,7 @@
     - [CTRL + x](#ctrl--x)
     - [CTRL + o](#ctrl--o)
     - [CTRL + s](#ctrl--s)
+    - [CTRL + k](#ctrl--k)
 
 ---
 
@@ -85,5 +86,11 @@ Salva o arquivo. Muito usado para salvar um arquivo de cópia. Como se fosse o S
 #### CTRL + s
 
 Salva o arquivo e permite ao usuário continuar trabalhando no arquivo.
+
+---
+
+#### CTRL + k
+
+Recorta o texto selecionado.
 
 ---
