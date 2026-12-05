@@ -10,6 +10,7 @@
     - [nano nome_arquivo](#nano-nome_arquivo)
     - [CTRL + g](#ctrl--g)
     - [CTRL + x](#ctrl--x)
+    - [CTRL + o](#ctrl--o)
 
 ---
 
@@ -71,5 +72,11 @@ Entra no menu de ajuda.
 #### CTRL + x
 
 Sai do editor e pergunta se deseja salvar o arquivo,  **y** para salvar e **n** para sair sem salvar, ou **Ctrl+c** para cancelar a saída do arquivo.
+
+---
+
+#### CTRL + o
+
+Salva o arquivo. Muito usado para salvar um arquivo de cópia. Como se fosse o Save as no Libre Office.
 
 ---
