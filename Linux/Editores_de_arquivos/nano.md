@@ -16,6 +16,7 @@
     - [CTRL + u](#ctrl--u)
     - [CTRL + w](#ctrl--w)
     - [CTRL + c](#ctrl--c)
+    - [CTRL + a](#ctrl--a)
 
 ---
 
@@ -120,5 +121,11 @@ Ex: [ line 13/100 (13%), col 8/94 (8%), char 93/5020 (1%) ].
 Porém se estiver dentro de outro comando ele serve para cancelar a operação, 
 
 Ex: Ctrl+c após o Ctrl+x cancela a saída do arquivo.
+
+---
+
+#### CTRL + a
+
+ Leva o cursor para o início da linha. A tecla _Home_ faz a mesma coisa.
 
 ---
