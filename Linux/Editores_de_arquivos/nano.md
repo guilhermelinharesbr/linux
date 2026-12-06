@@ -15,6 +15,7 @@
     - [CTRL + k](#ctrl--k)
     - [CTRL + u](#ctrl--u)
     - [CTRL + w](#ctrl--w)
+    - [CTRL + c](#ctrl--c)
 
 ---
 
@@ -107,5 +108,17 @@ Cola o texto.
 
 Faz uma busca no texto.
 A letra _w_ vem de _where_.
+
+---
+
+#### CTRL + c
+
+Mostra a posição atual do cursor. 
+
+Ex: [ line 13/100 (13%), col 8/94 (8%), char 93/5020 (1%) ]. 
+
+Porém se estiver dentro de outro comando ele serve para cancelar a operação, 
+
+Ex: Ctrl+c após o Ctrl+x cancela a saída do arquivo.
 
 ---
