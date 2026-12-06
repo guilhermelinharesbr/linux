@@ -17,6 +17,7 @@
     - [CTRL + w](#ctrl--w)
     - [CTRL + c](#ctrl--c)
     - [CTRL + a](#ctrl--a)
+    - [CTRL + e](#ctrl--e)
 
 ---
 
@@ -126,6 +127,12 @@ Ex: Ctrl+c após o Ctrl+x cancela a saída do arquivo.
 
 #### CTRL + a
 
- Leva o cursor para o início da linha. A tecla _Home_ faz a mesma coisa.
+Leva o cursor para o _início_ da linha. A tecla _Home_ faz a mesma coisa.
+
+---
+
+#### CTRL + e
+
+Leva o cursor para o _fim_ da linha. A tecla _End_ faz a mesma coisa.
 
 ---
