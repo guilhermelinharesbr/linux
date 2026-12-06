@@ -14,6 +14,7 @@
     - [CTRL + s](#ctrl--s)
     - [CTRL + k](#ctrl--k)
     - [CTRL + u](#ctrl--u)
+    - [CTRL + w](#ctrl--w)
 
 ---
 
@@ -99,5 +100,12 @@ Recorta o texto selecionado.
 #### CTRL + u
 
 Cola o texto.
+
+---
+
+#### CTRL + w
+
+Faz uma busca no texto.
+A letra _w_ vem de _where_.
 
 ---
