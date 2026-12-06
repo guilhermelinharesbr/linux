@@ -18,6 +18,7 @@
     - [CTRL + c](#ctrl--c)
     - [CTRL + a](#ctrl--a)
     - [CTRL + e](#ctrl--e)
+    - [CTRL + y](#ctrl--y)
 
 ---
 
@@ -134,5 +135,11 @@ Leva o cursor para o _início_ da linha. A tecla _Home_ faz a mesma coisa.
 #### CTRL + e
 
 Leva o cursor para o _fim_ da linha. A tecla _End_ faz a mesma coisa.
+
+---
+
+#### CTRL + y
+
+Leva o cursor para a linha mais acima.  A tecla _Page Up_ faz a mesma coisa.
 
 ---
