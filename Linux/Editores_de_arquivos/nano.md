@@ -13,6 +13,7 @@
     - [CTRL + o](#ctrl--o)
     - [CTRL + s](#ctrl--s)
     - [CTRL + k](#ctrl--k)
+    - [CTRL + u](#ctrl--u)
 
 ---
 
@@ -92,5 +93,11 @@ Salva o arquivo e permite ao usuário continuar trabalhando no arquivo.
 #### CTRL + k
 
 Recorta o texto selecionado.
+
+---
+
+#### CTRL + u
+
+Cola o texto.
 
 ---
