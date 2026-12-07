@@ -98,6 +98,7 @@
 - [testparm](#testparm)
 - [time](#time)
 - [timedatctl](#timedatectl)
+- [tldr](#tldr)
 - [touch](#touch)
 - [tr](#tr)
 - [traceroute](#traceroute)
@@ -1328,6 +1329,17 @@ sudo **timedatectl set-timezone America/Fortaleza** ->
 Configura a time zone de Fortaleza UTC-3.
 
 **timedatectl** -> Para verificar se ficou com o horário de Fortaleza, ou usar o comando _date_.
+
+---
+
+#### tldr
+
+O **tldr** (Too Long; Didn't Read) é uma ferramenta de linha de comando que mostra exemplos práticos e diretos de como usar comandos do Linux/Unix, sem as páginas extensas e cheias de detalhes do _man_.
+
+Ex. Mostra exemplos do comando rsync:
+```bash
+tldr rsync
+```
 
 ---
 
