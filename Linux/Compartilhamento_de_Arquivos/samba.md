@@ -8,6 +8,7 @@
 - [Pacotes de instalação](#pacotes-de-instalação)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
+- [Versões](#versões)
 
 ---
 
@@ -59,5 +60,15 @@ Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 - **/var/log/samba/log.smbd** -> Derivados do Red Hat/Debian. Arquivo de log do _smb_.
 - **/var/log/samba/log.winbindd** -> Derivados do Red Hat/Debian. Arquivo de log do _winbind_.
 - **/etc/samba/lmhosts** -> Derivados do Red Hat. O mapeamento de IP e nomes é feito a partir do arquivo /etc/samba/Imhosts. Este arquivo é muito parecido com o /etc/hosts do Linux, no qual o IP é seguido do nome da máquina.
+
+---
+
+#### Versões
+
+O Samba foi lançado em 1992.
+
+A versão mais antiga que tem no site é a 1.9.17 de 1997.
+
+A versão mais recente que tem no site é a 4.24.9 de 01/12/2026.
 
 ---
