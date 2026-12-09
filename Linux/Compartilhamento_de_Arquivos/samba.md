@@ -4,6 +4,7 @@
 
 ### Sumário
 - [Definição](#definição)
+- [Site oficial](#site-oficial)
 - [Pacotes de instalação](#pacotes-de-instalação)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
@@ -15,6 +16,12 @@
 O **Samba** é a implementação de código aberto mais rica em recursos dos protocolos SMB e Active Directory para sistemas Linux e UNIX.
 
 O Samba fornece serviços de arquivo e impressão seguros, estáveis ​​e rápidos para todos os clientes que utilizam SMB e outros protocolos AD, como LDAP e Kerberos.
+
+---
+
+#### Site Oficial
+
+- [Samba site oficial](https://www.samba.org/)
 
 ---
 
