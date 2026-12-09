@@ -50,5 +50,7 @@ Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 - **/etc/samba/smb.conf** -> Derivados do Red Hat/Debian. Principal arquivo de configuração.
 - **/var/log/samba/log.nmbd** -> Derivados do Red Hat/Debian. Arquivo de log do _nmb_.
 - **/var/log/samba/log.smbd** -> Derivados do Red Hat/Debian. Arquivo de log do _smb_.
+- **/var/log/samba/log.winbindd** -> Derivados do Red Hat/Debian. Arquivo de log do _winbind_.
+- **/etc/samba/lmhosts** -> Derivados do Red Hat. O mapeamento de IP e nomes é feito a partir do arquivo /etc/samba/Imhosts. Este arquivo é muito parecido com o /etc/hosts do Linux, no qual o IP é seguido do nome da máquina.
 
 ---
