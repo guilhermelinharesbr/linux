@@ -4,6 +4,7 @@
 
 ### Sumário
 - [Definição](#definição)
+- [Pacotes de instalação](#pacotes-de-instalação)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
 
@@ -15,6 +16,21 @@ O **Samba** é a implementação de código aberto mais rica em recursos dos pro
 
 O Samba fornece serviços de arquivo e impressão seguros, estáveis ​​e rápidos para todos os clientes que utilizam SMB e outros protocolos AD, como LDAP e Kerberos.
 
+---
+
+#### Pacotes de instalação
+
+Derivados do Debian:
+```bash
+apt install samba samba-client
+```
+
+Derivados do Red Hat:
+```bash
+dnf install samba samba-client
+ou
+yum install samba samba-client
+```
 
 ---
 
