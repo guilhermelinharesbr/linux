@@ -6,6 +6,7 @@
 - [Definição](#definição)
 - [Site oficial](#site-oficial)
 - [Pacotes de instalação](#pacotes-de-instalação)
+- [Comandos](#comandos)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
 - [Versões](#versões)
@@ -39,6 +40,13 @@ dnf install samba samba-client
 ou
 yum install samba samba-client
 ```
+
+---
+
+#### Comandos
+
+- **testparm** -> Testa a sintaxe do arquivo _/etc/samba/smb.conf_.
+- **testparm -V** -> Informa a versão do Samba.
 
 ---
 
