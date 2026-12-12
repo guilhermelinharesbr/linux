@@ -9,6 +9,7 @@
 - [Comandos](#comandos)
 - [Diretórios](#diretórios)
 - [Arquivos](#arquivos)
+- [Serviços/Portas](#serviçosportas)
 - [Versões](#versões)
 
 ---
@@ -68,6 +69,12 @@ Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 - **/var/log/samba/log.smbd** -> Derivados do Red Hat/Debian. Arquivo de log do _smb_.
 - **/var/log/samba/log.winbindd** -> Derivados do Red Hat/Debian. Arquivo de log do _winbind_.
 - **/etc/samba/lmhosts** -> Derivados do Red Hat. O mapeamento de IP e nomes é feito a partir do arquivo /etc/samba/Imhosts. Este arquivo é muito parecido com o /etc/hosts do Linux, no qual o IP é seguido do nome da máquina.
+
+---
+
+#### Serviços/Portas
+
+- **ps aux | grep smb** -> Derivados do Red Hat. O serviço **smb** e daemon é _smbd_.
 
 ---
 
