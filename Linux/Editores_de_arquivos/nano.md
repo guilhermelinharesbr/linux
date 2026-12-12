@@ -23,6 +23,7 @@
 - [COMANDOS COM ALT](#comandos-com-alt)
     - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
     - [ALT + u](#alt--u)
+    - [ALT + e](#alt--e)
 
 
 ---
@@ -166,5 +167,11 @@ Leva o cursor para a primeira coluna e primeira linha do arquivo.
 #### ALT + u
 
 Desfaz a última alteração independente da linha. Ao continuar usando o **Alt+u** ele vai desfazendo cada alteração até não sobrar nenhuma.
+
+---
+
+#### ALT + e
+
+Refaz as alterações. É o inverso do **Alt+u**.
 
 ---
