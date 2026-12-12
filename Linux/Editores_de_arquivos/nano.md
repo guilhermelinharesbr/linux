@@ -21,7 +21,8 @@
     - [CTRL + e](#ctrl--e)
     - [CTRL + y](#ctrl--y)
 - [COMANDOS COM ALT](#comandos-com-alt)
-- [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
+    - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
+    - [ALT + u](#alt--u)
 
 
 ---
@@ -159,5 +160,11 @@ Leva o cursor para a linha mais acima.  A tecla _Page Up_ faz a mesma coisa.
 #### ALT + símbolo (\\) barra invertida
 
 Leva o cursor para a primeira coluna e primeira linha do arquivo.
+
+---
+
+#### ALT + u
+
+Desfaz a última alteração independente da linha. Ao continuar usando o **Alt+u** ele vai desfazendo cada alteração até não sobrar nenhuma.
 
 ---
