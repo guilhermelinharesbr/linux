@@ -8,6 +8,7 @@
 - [Comandos](#comandos)
     - [nano](#nano-1)
     - [nano nome_arquivo](#nano-nome_arquivo)
+    - [nano --version](#nano---version)
 - [COMANDOS COM CTRL](#comandos-com-ctrl)
     - [CTRL + g](#ctrl--g)
     - [CTRL + x](#ctrl--x)
@@ -75,6 +76,12 @@ Entra no editor. Já entra em modo de edição.
 #### nano nome_arquivo
 
 Entra no editor e já coloca um nome no arquivo, ou então edita um arquivo já existente. Já entra em modo de edição.
+
+---
+
+#### nano --version
+
+Exibe a versão do editor.
 
 ---
 
