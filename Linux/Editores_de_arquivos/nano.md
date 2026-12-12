@@ -20,6 +20,7 @@
     - [CTRL + a](#ctrl--a)
     - [CTRL + e](#ctrl--e)
     - [CTRL + y](#ctrl--y)
+    - [CTRL + v](#ctrl--v)
 - [COMANDOS COM ALT](#comandos-com-alt)
     - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
     - [ALT + u](#alt--u)
@@ -151,6 +152,13 @@ Leva o cursor para o _fim_ da linha. A tecla _End_ faz a mesma coisa.
 #### CTRL + y
 
 Leva o cursor para a linha mais acima.  A tecla _Page Up_ faz a mesma coisa.
+
+---
+
+#### CTRL + v
+
+Leva o cursor para a linha mais abaixo. A tecla _Page Down_ faz a mesma coisa.
+
 
 ---
 
