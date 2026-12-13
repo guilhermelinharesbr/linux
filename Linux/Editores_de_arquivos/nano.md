@@ -9,7 +9,7 @@
     - [nano](#nano-1)
     - [nano nome_arquivo](#nano-nome_arquivo)
     - [nano --version](#nano---version)
-- [COMANDOS COM CTRL](#comandos-com-ctrl)
+- [COMANDOS com CTRL](#comandos-com-ctrl)
     - [CTRL + g](#ctrl--g)
     - [CTRL + x](#ctrl--x)
     - [CTRL + o](#ctrl--o)
@@ -24,8 +24,9 @@
     - [CTRL + v](#ctrl--v)
     - [CTRL + símbolo ( / ) barra + Nº da linha](#ctrl--símbolo--barra--nº-da-linha)
     - [CTRL + símbolo ( _ ) underline + Nº da linha](#ctrl--símbolo-_-underline--nº-da-linha)
-- [COMANDOS COM ALT](#comandos-com-alt)
+- [COMANDOS com ALT](#comandos-com-alt)
     - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
+    - [ALT + símbolo ( / ) barra](#alt--símbolo----barra)
     - [ALT + u](#alt--u)
     - [ALT + e](#alt--e)
 
@@ -87,7 +88,7 @@ Exibe a versão do editor.
 
 ---
 
-### COMANDOS COM CTRL
+### COMANDOS com CTRL
 
 ---
 
@@ -183,13 +184,19 @@ Faz o mesmo que Ctrl+/.
 
 ---
 
-### COMANDOS COM ALT
+### COMANDOS com ALT
 
 ---
 
 #### ALT + símbolo ( \\ ) barra invertida
 
 Leva o cursor para a primeira coluna e primeira linha do arquivo.
+
+---
+
+#### ALT + símbolo ( / ) barra
+
+Leva o cursor para a linha após a última.
 
 ---
 
