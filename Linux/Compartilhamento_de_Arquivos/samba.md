@@ -78,6 +78,7 @@ Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 Derivados do Debian. O _serviço e o daemon_ se chamam **smbd**.
 - **ps aux | grep nmb** -> Derivados do Red Hat. O serviço **nmb** e daemon é _nmbd_.
 Derivados do Debian. O _serviço e o daemon_ se chamam **nmbd**.
+- **ps aux | grep winbind** -> Derivados do Red Hat/Debian. O serviço **winbind** e daemon é **winbindd**.
 
 ---
 
