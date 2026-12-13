@@ -22,6 +22,7 @@
     - [CTRL + e](#ctrl--e)
     - [CTRL + y](#ctrl--y)
     - [CTRL + v](#ctrl--v)
+    - [CTRL + símbolo (/) barra + Nº da linha](#ctrl--símbolo--barra--nº-da-linha)
 - [COMANDOS COM ALT](#comandos-com-alt)
     - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
     - [ALT + u](#alt--u)
@@ -166,6 +167,12 @@ Leva o cursor para a linha mais acima.  A tecla _Page Up_ faz a mesma coisa.
 
 Leva o cursor para a linha mais abaixo. A tecla _Page Down_ faz a mesma coisa.
 
+---
+
+#### CTRL + símbolo (/) barra + Nº da linha
+
+ Leva o cursor para a linha escolhida. 
+ Ex: Ao digitar só 9, ele vai para linha 9, mas se digitar 9,7 ele vai para linha 9 e para a coluna(caractere) 7, espaços em branco contam.
 
 ---
 
