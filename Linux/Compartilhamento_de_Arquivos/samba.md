@@ -75,6 +75,9 @@ Nesta seção serão mostrados os principais arquivos usados pelo SAMBA:
 #### Serviços/Portas
 
 - **ps aux | grep smb** -> Derivados do Red Hat. O serviço **smb** e daemon é _smbd_.
+Derivados do Debian. O _serviço e o daemon_ se chamam **smbd**.
+- **ps aux | grep nmb** -> Derivados do Red Hat. O serviço **nmb** e daemon é _nmbd_.
+Derivados do Debian. O _serviço e o daemon_ se chamam **nmbd**.
 
 ---
 
