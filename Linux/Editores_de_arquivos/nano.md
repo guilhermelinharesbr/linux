@@ -22,7 +22,8 @@
     - [CTRL + e](#ctrl--e)
     - [CTRL + y](#ctrl--y)
     - [CTRL + v](#ctrl--v)
-    - [CTRL + símbolo (/) barra + Nº da linha](#ctrl--símbolo--barra--nº-da-linha)
+    - [CTRL + símbolo ( / ) barra + Nº da linha](#ctrl--símbolo--barra--nº-da-linha)
+    - [CTRL + símbolo ( _ ) underline + Nº da linha](#ctrl--símbolo-_-underline--nº-da-linha)
 - [COMANDOS COM ALT](#comandos-com-alt)
     - [ALT + símbolo ( \ ) barra invertida](#alt--símbolo--barra-invertida)
     - [ALT + u](#alt--u)
@@ -169,10 +170,16 @@ Leva o cursor para a linha mais abaixo. A tecla _Page Down_ faz a mesma coisa.
 
 ---
 
-#### CTRL + símbolo (/) barra + Nº da linha
+#### CTRL + símbolo ( / ) barra + Nº da linha
 
- Leva o cursor para a linha escolhida. 
- Ex: Ao digitar só 9, ele vai para linha 9, mas se digitar 9,7 ele vai para linha 9 e para a coluna(caractere) 7, espaços em branco contam.
+Leva o cursor para a linha escolhida. 
+Ex: Ao digitar só 9, ele vai para linha 9, mas se digitar 9,7 ele vai para linha 9 e para a coluna(caractere) 7, espaços em branco contam.
+
+---
+
+#### CTRL + símbolo ( _ ) underline + Nº da linha
+
+Faz o mesmo que Ctrl+/.
 
 ---
 
@@ -180,7 +187,7 @@ Leva o cursor para a linha mais abaixo. A tecla _Page Down_ faz a mesma coisa.
 
 ---
 
-#### ALT + símbolo (\\) barra invertida
+#### ALT + símbolo ( \\ ) barra invertida
 
 Leva o cursor para a primeira coluna e primeira linha do arquivo.
 
